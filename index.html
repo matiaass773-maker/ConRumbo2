@@ -1,210 +1,175 @@
-<!doctype html>
-<html lang="es-AR">
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Método BASE · Con Rumbo | Desarrollo profesional con dirección</title>
-  <meta name="description" content="Programa RUMBO con Método BASE: 10 semanas para ordenar tu plata, tu trabajo y tus decisiones. Híbrido, presencial en Mar del Plata y online en vivo, con Rama Caffarena.">
-  <meta name="theme-color" content="#0D1015">
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_AR">
-  <meta property="og:title" content="Método BASE · Con Rumbo">
-  <meta property="og:description" content="Dejá de saber lo que tenés que hacer y no hacerlo. Un programa de desarrollo profesional con BASE: plata, acción, trabajo y entorno.">
-  <!-- [COMPLETAR] URL final del sitio y una imagen de 1200x630 px en /img/og-image.jpg -->
-  <meta property="og:url" content="[COMPLETAR]">
-  <meta property="og:image" content="img/og-image.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sorts+Mill+Goudy&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add('js');</script>
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <!-- 1. Encabezado -->
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio">Con Rumbo <span aria-hidden="true">·</span> <span class="brand-sub">Método BASE</span></a>
-
-      <nav class="site-nav" id="site-nav" aria-label="Principal">
-        <ul class="nav-list">
-          <li><a href="#metodo">Método</a></li>
-          <li><a href="#como">Programa</a></li>
-          <li><a href="#formatos">Formatos</a></li>
-          <li><a href="#rama">Sobre Rama</a></li>
-          <li><a href="#faq">Preguntas</a></li>
-          <li class="nav-cta"><a class="btn" data-wa href="#">Escribime por WhatsApp</a></li>
-        </ul>
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">Con Rumbo · Método BASE</a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#metodo">Método</a>
+        <a href="#programa">Programa</a>
+        <a href="#formatos">Formatos</a>
+        <a href="#sobre-rama">Sobre Rama</a>
+        <a href="#preguntas">Preguntas</a>
       </nav>
-
-      <a class="btn btn-sm header-cta" data-wa href="#">Escribime</a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-      </button>
+      <a class="btn btn-primary" href="#contacto">Escribime</a>
     </div>
   </header>
 
   <main id="contenido">
-
-    <!-- 2. Hero -->
-    <section id="inicio" class="section dark hero">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Programa RUMBO · Desarrollo profesional</p>
-          <h1>Dejá de <span class="mark">saber</span> lo que tenés que hacer y <span class="mark">no hacerlo</span>.</h1>
-          <p class="lead">Método BASE: herramientas concretas para ordenar tu plata, tu trabajo y tus decisiones.</p>
-          <a class="btn btn-lg" data-wa href="#">
-            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-            Quiero encontrar mi rumbo
-          </a>
-          <p class="note">10 semanas. Presencial en Mar del Plata y online en vivo.</p>
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="eyebrow">PROGRAMA RUMBO · DESARROLLO PROFESIONAL</div>
+        <h1>Dejá de saber lo que tenés que hacer y no hacerlo.</h1>
+        <p class="hero-sub">Método BASE: herramientas concretas para ordenar tu plata, tu trabajo y tus decisiones.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contacto">Quiero encontrar mi rumbo</a>
+          <a class="btn btn-outline" href="#metodo">Conocer el método</a>
         </div>
-        <div class="hero-photo reveal">
-          <img class="photo ratio-4x5" src="img/rama-retrato.jpg" alt="Ramiro “Rama” Caffarena, de saco azul y brazos cruzados en un estudio" width="1074" height="1600" style="object-position: 50% 20%;" fetchpriority="high" decoding="async">
-        </div>
+        <p class="hero-meta">10 semanas. Presencial en Mar del Plata y online en vivo.</p>
       </div>
     </section>
 
-    <!-- 3. El problema -->
-    <section id="problema" class="section light">
+    <section class="section" id="dolores">
       <div class="container">
-        <h2 class="reveal">¿Te suena <span class="mark">alguna</span>?</h2>
-        <ul class="problem-list">
-          <li class="problem reveal">
-            <p class="problem-quote">“Empezás el mes con un plan que no llega al día 20.”</p>
+        <h2>¿Te suena alguna?</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>“Empezás el mes con un plan que no llega al día 20.”</h3>
             <p>Arrancás con objetivos y prioridades claras. A la segunda semana ya estás apagando incendios.</p>
-          </li>
-          <li class="problem reveal">
-            <p class="problem-quote">“Cerrás el mes sin saber a dónde fue la plata.”</p>
+          </article>
+          <article class="card">
+            <h3>“Cerrás el mes sin saber a dónde fue la plata.”</h3>
             <p>Cobrás, pagás lo de siempre y la plata se va. No es que ganes poco: es que no hay un sistema.</p>
-          </li>
-          <li class="problem reveal">
-            <p class="problem-quote">“Este lunes sí empiezo.”</p>
+          </article>
+          <article class="card">
+            <h3>“Este lunes sí empiezo.”</h3>
             <p>Ordenar tus números, organizarte, retomar eso que dejaste. Lo sabés. Siempre queda para el lunes que viene.</p>
-          </li>
-          <li class="problem reveal">
-            <p class="problem-quote">“Venís pateando una decisión importante.”</p>
+          </article>
+          <article class="card">
+            <h3>“Venís pateando una decisión importante.”</h3>
             <p>Pedir el aumento, cambiar de trabajo, largarte con lo tuyo. Postergar también es decidir, y también tiene costo.</p>
-          </li>
+          </article>
+        </div>
+        <p class="lead-strong"><strong>No te falta información. Te faltan herramientas reales y criterio para usarlas.</strong></p>
+
+        <h3 class="subheading">Qué no es RUMBO</h3>
+        <ul class="bullet-list">
+          <li>✕ Un curso de coaching motivacional</li>
+          <li>✕ Terapia psicológica</li>
+          <li>✕ Un curso financiero tradicional</li>
+          <li>✕ Una propuesta de “hacete millonario”</li>
+          <li>✕ Un programa de fórmulas rápidas</li>
         </ul>
-        <p class="bridge reveal">No te falta información. Te faltan herramientas reales y criterio para usarlas.</p>
-        <div class="not-box reveal">
-          <h3>Qué no es RUMBO</h3>
-          <ul class="not-list">
-            <li>Un curso de coaching motivacional</li>
-            <li>Terapia psicológica</li>
-            <li>Un curso financiero tradicional</li>
-            <li>Una propuesta de “hacete millonario”</li>
-            <li>Un programa de fórmulas rápidas</li>
-          </ul>
-          <p>Tampoco busca decirte qué vida deberías tener. Son herramientas concretas aplicadas a tu vida cotidiana.</p>
-        </div>
+        <p class="note-italic"><em>Tampoco busca decirte qué vida deberías tener. Son herramientas concretas aplicadas a tu vida cotidiana.</em></p>
       </div>
     </section>
 
-    <!-- 4. El método -->
-    <section id="metodo" class="section dark">
+    <section class="section" id="metodo">
       <div class="container">
-        <p class="eyebrow reveal">El método</p>
-        <h2 class="reveal">Cuatro pilares para crecer con <span class="mark">BASE</span>.</h2>
-        <p class="lead reveal">Sin fórmulas vacías ni promesas aspiracionales: herramientas para tu realidad.</p>
-        <div class="pillars">
-          <article class="pillar reveal">
-            <span class="pillar-letter" aria-hidden="true">B</span>
+        <div class="eyebrow">EL MÉTODO</div>
+        <h2>Cuatro pilares para crecer con BASE.</h2>
+        <p>Sin fórmulas vacías ni promesas aspiracionales: herramientas para tu realidad.</p>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="pillar-badge">B</div>
             <h3>Bolsillo</h3>
-            <p class="pillar-tag">Orden financiero personal</p>
+            <div class="pillar-tag">ORDEN FINANCIERO PERSONAL</div>
             <p>Hábitos económicos, consumo impulsivo y administración del sueldo. Saber qué entra, qué sale y qué queda.</p>
-            <p class="pillar-quote">“Ganar más sin orden es solo gastar más rápido.”</p>
+            <p class="quote">“Ganar más sin orden es solo gastar más rápido.”</p>
           </article>
-          <article class="pillar reveal">
-            <span class="pillar-letter" aria-hidden="true">A</span>
+
+          <article class="card">
+            <div class="pillar-badge">A</div>
             <h3>Acción</h3>
-            <p class="pillar-tag">Ejecución y constancia</p>
+            <div class="pillar-tag">EJECUCIÓN Y CONSTANCIA</div>
             <p>Procrastinación, abandono de hábitos y recaídas. Sistemas simples que te sostienen aunque no haya ganas.</p>
-            <!-- Frases de A, S y E: propuestas, a confirmar con Rama -->
-            <p class="pillar-quote">“Las ganas te hacen arrancar. El sistema te hace seguir.”</p>
+            <p class="quote">“Las ganas te hacen arrancar. El sistema te hace seguir.”</p>
           </article>
-          <article class="pillar reveal">
-            <span class="pillar-letter" aria-hidden="true">S</span>
+
+          <article class="card">
+            <div class="pillar-badge">S</div>
             <h3>Situación laboral</h3>
-            <p class="pillar-tag">Desarrollo profesional real</p>
+            <div class="pillar-tag">DESARROLLO PROFESIONAL REAL</div>
             <p>Crecimiento laboral, compromiso, aprendizaje continuo y valor profesional. Mirar dónde estás hoy y hacia dónde querés ir.</p>
-            <p class="pillar-quote">“No podés cambiar lo que no te animás a mirar.”</p>
+            <p class="quote">“No podés cambiar lo que no te animás a mirar.”</p>
           </article>
-          <article class="pillar reveal">
-            <span class="pillar-letter" aria-hidden="true">E</span>
+
+          <article class="card">
+            <div class="pillar-badge">E</div>
             <h3>Entorno</h3>
-            <p class="pillar-tag">Relaciones, conversaciones y contexto</p>
+            <div class="pillar-tag">RELACIONES, CONVERSACIONES Y CONTEXTO</div>
             <p>Comunicación, vínculos laborales y conversaciones difíciles. Construir un entorno que te impulse en vez de frenarte.</p>
-            <p class="pillar-quote">“Las conversaciones que tenés construyen el entorno en el que vivís.”</p>
+            <p class="quote">“Las conversaciones que tenés construyen el entorno en el que vivís.”</p>
           </article>
         </div>
-        <p class="criterio reveal"><strong>Criterio</strong>, el eje transversal de todo el programa: toma de decisiones, impulsividad, urgencia y coherencia. Aprender a decidir mejor. Una metodología propia de NORTE, creada para Argentina.</p>
+
+        <p class="criterio-note">
+          <strong>Criterio</strong>, el eje transversal de todo el programa: toma de decisiones, impulsividad, urgencia y coherencia. Aprender a decidir mejor. Una metodología propia de NORTE, creada para Argentina.
+        </p>
       </div>
     </section>
 
-    <!-- 5. Cómo trabajamos -->
-    <section id="como" class="section light">
+    <section class="section" id="como-trabajamos">
       <div class="container">
-        <p class="eyebrow reveal">Cómo trabajamos</p>
-        <h2 class="reveal">Tres pasos. <span class="mark">Sin vueltas</span>.</h2>
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step-num" aria-hidden="true">01</span>
+        <div class="eyebrow">CÓMO TRABAJAMOS</div>
+        <h2>Tres pasos. Sin vueltas.</h2>
+        <div class="grid-3">
+          <article class="card">
+            <div class="step-num">01</div>
             <h3>Diagnóstico</h3>
             <p>Arrancamos por tu realidad actual: dinero, trabajo y lo que venís postergando.</p>
-            <p class="step-quote">“Un plan sin diagnóstico es una lista de deseos.”</p>
-          </li>
-          <li class="step reveal">
-            <span class="step-num" aria-hidden="true">02</span>
+            <p class="quote">“Un plan sin diagnóstico es una lista de deseos.”</p>
+          </article>
+          <article class="card">
+            <div class="step-num">02</div>
             <h3>Plan de acción</h3>
             <p>Ejercicios, workbook y un plan de acción personal con pasos concretos. Lo que hacés primero y lo que dejás de hacer.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step-num" aria-hidden="true">03</span>
+          </article>
+          <article class="card">
+            <div class="step-num">03</div>
             <h3>Seguimiento</h3>
             <p>Seguimiento personal y una evaluación comparativa de tu evolución con el Índice BASE. Se ajusta con datos, no con sensaciones.</p>
-          </li>
-        </ol>
-
-        <div class="classes reveal">
-          <h3>Las clases del Programa RUMBO</h3>
-          <p class="classes-sub">Un workshop guiado y aplicado: contenido práctico, ejercicios, reflexión y dinámicas grupales.</p>
-          <ol class="class-list">
-            <li><span>Clase 1</span>Diagnóstico de crecimiento: dinero, trabajo y realidad actual</li>
-            <li><span>Clase 2</span>Cómo dejar de sobrevivir con tu sueldo</li>
-            <li><span>Clase 3</span>Por qué sabés lo que tenés que hacer… pero no lo hacés</li>
-            <li><span>Clase 4</span>Constancia: el problema que nadie quiere trabajar</li>
-            <li><span>Clase 5</span>Cómo crecer dentro del mundo laboral actual</li>
-            <li><span>Clase 6</span>Cómo las conversaciones construyen o destruyen tu trabajo</li>
-            <li><span>Clase 7</span>El entorno que te impulsa o te frena</li>
-            <li><span>Clase 8</span>Criterio: aprender a decidir mejor</li>
-            <li><span>Clase 9</span>Qué vida estás construyendo realmente</li>
-          </ol>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 6. Formatos -->
-    <section id="formatos" class="section dark">
+    <section class="section" id="programa">
       <div class="container">
-        <p class="eyebrow reveal">Formatos</p>
-        <h2 class="reveal">Elegí cómo <span class="mark">arrancar</span>.</h2>
-        <div class="formats">
-          <article class="format reveal">
+        <h2>Las clases del Programa RUMBO</h2>
+        <p>Un workshop guiado y aplicado: contenido práctico, ejercicios, reflexión y dinámicas grupales.</p>
+        <ol class="class-list">
+          <li class="class-item"><span class="class-label">CLASE 1</span><span>Diagnóstico de crecimiento: dinero, trabajo y realidad actual</span></li>
+          <li class="class-item"><span class="class-label">CLASE 2</span><span>Cómo dejar de sobrevivir con tu sueldo</span></li>
+          <li class="class-item"><span class="class-label">CLASE 3</span><span>Por qué sabés lo que tenés que hacer… pero no lo hacés</span></li>
+          <li class="class-item"><span class="class-label">CLASE 4</span><span>Constancia: el problema que nadie quiere trabajar</span></li>
+          <li class="class-item"><span class="class-label">CLASE 5</span><span>Cómo crecer dentro del mundo laboral actual</span></li>
+          <li class="class-item"><span class="class-label">CLASE 6</span><span>Cómo las conversaciones construyen o destruyen tu trabajo</span></li>
+          <li class="class-item"><span class="class-label">CLASE 7</span><span>El entorno que te impulsa o te frena</span></li>
+          <li class="class-item"><span class="class-label">CLASE 8</span><span>Criterio: aprender a decidir mejor</span></li>
+          <li class="class-item"><span class="class-label">CLASE 9</span><span>Qué vida estás construyendo realmente</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="formatos">
+      <div class="container">
+        <div class="eyebrow">FORMATOS</div>
+        <h2>Elegí cómo arrancar.</h2>
+        <div class="grid-2">
+          <article class="card">
             <h3>Programa RUMBO</h3>
-            <p class="format-sub">Grupal, con otras personas que están buscando lo mismo que vos.</p>
-            <ul class="checks">
+            <p>Grupal, con otras personas que están buscando lo mismo que vos.</p>
+            <ul class="bullet-list">
               <li>10 semanas de trabajo</li>
               <li>Híbrido: presencial y online en vivo, en la misma cursada</li>
               <li>Workbook en cada clase: ejercicios y reflexiones guiadas</li>
@@ -212,142 +177,97 @@
               <li>Seguimiento y evolución medida con el Índice BASE</li>
               <li>Certificado final</li>
             </ul>
-            <a class="btn" data-wa data-wa-text="Hola Rama, quiero info del Programa RUMBO." href="#">Consultar por el programa</a>
+            <a class="btn btn-primary" href="#contacto">Consultar por el programa</a>
           </article>
-          <article class="format reveal">
+
+          <article class="card">
             <h3>Individual 1 a 1</h3>
-            <p class="format-sub">Trabajamos sobre tu situación, a tu ritmo.</p>
-            <ul class="checks">
+            <p>Trabajamos sobre tu situación, a tu ritmo.</p>
+            <ul class="bullet-list">
               <li>[COMPLETAR: qué incluye el formato individual]</li>
               <li>[COMPLETAR]</li>
               <li>[COMPLETAR]</li>
             </ul>
-            <a class="btn" data-wa data-wa-text="Hola Rama, quiero info del Método BASE individual 1 a 1." href="#">Consultar por el 1 a 1</a>
+            <a class="btn btn-outline" href="#contacto">Consultar por el 1 a 1</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 7. Sobre Rama -->
-    <section id="rama" class="section light">
-      <div class="container about-grid">
-        <div class="about-photo reveal">
-          <img class="photo ratio-4x5" src="img/rama-retrato.jpg" alt="Rama Caffarena, asesor y coach, de saco azul y brazos cruzados en un estudio" width="1074" height="1600" style="object-position: 50% 20%;" loading="lazy" decoding="async">
-        </div>
-        <div class="about-copy reveal">
-          <p class="eyebrow">Quién está detrás</p>
-          <h2>Soy <span class="mark">Rama</span>.</h2>
-          <p>Ramiro Caffarena. Soy asesor y coach en Mar del Plata.</p>
-          <p>Acompaño a personas y negocios a cumplir metas y objetivos. No con frases motivacionales: con herramientas, plan de acción, gestión, medibles y datos.</p>
-          <p>Con Rumbo nació para eso: trabajar con tu realidad y construir una trayectoria con dirección clara. El crecimiento profesional no se improvisa, se diseña con intención.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. Testimonios: OCULTA hasta tener testimonios reales. Para mostrarla, borrar las líneas de comentario de apertura y cierre.
-    <section id="testimonios" class="section dark">
+    <section class="section" id="sobre-rama">
       <div class="container">
-        <p class="eyebrow reveal">Testimonios</p>
-        <h2 class="reveal">Lo que dicen <span class="mark">quienes ya lo hicieron</span>.</h2>
-        <div class="testimonials">
-          <figure class="testimonial reveal">
-            <blockquote><p>[COMPLETAR: testimonio real 1]</p></blockquote>
-            <figcaption>[COMPLETAR: nombre] · [COMPLETAR: profesión]</figcaption>
-          </figure>
-          <figure class="testimonial reveal">
-            <blockquote><p>[COMPLETAR: testimonio real 2]</p></blockquote>
-            <figcaption>[COMPLETAR: nombre] · [COMPLETAR: profesión]</figcaption>
-          </figure>
-          <figure class="testimonial reveal">
-            <blockquote><p>[COMPLETAR: testimonio real 3]</p></blockquote>
-            <figcaption>[COMPLETAR: nombre] · [COMPLETAR: profesión]</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-    FIN testimonios -->
-
-    <!-- 9. Preguntas frecuentes -->
-    <section id="faq" class="section dark">
-      <div class="container narrow">
-        <p class="eyebrow reveal">Preguntas frecuentes</p>
-        <h2 class="reveal">Lo que <span class="mark">siempre</span> me preguntan.</h2>
-        <div class="faq reveal">
-          <details>
-            <summary>¿Para quién es el Método BASE?</summary>
-            <div class="faq-body">
-              <p>Para personas que trabajan en relación de dependencia, lideran equipos o emprenden, y quieren más orden y dirección. Si sentís desorden o agotamiento, querés mejorar tu relación con la plata, sostener hábitos o crecer profesionalmente, es para vos. No hace falta experiencia previa.</p>
-            </div>
-          </details>
-          <details>
-            <summary>¿Cuánto dura?</summary>
-            <div class="faq-body">
-              <p>El Programa RUMBO dura 10 semanas. [COMPLETAR: frecuencia de encuentros y duración del 1 a 1]</p>
-            </div>
-          </details>
-          <details>
-            <summary>¿Es presencial u online?</summary>
-            <div class="faq-body">
-              <p>Es híbrido: combina encuentros presenciales con encuentros online en vivo. [COMPLETAR: lugar de los presenciales y si se puede cursar 100% online]</p>
-            </div>
-          </details>
-          <details>
-            <summary>¿Entregan certificado?</summary>
-            <div class="faq-body">
-              <p>Sí. Al terminar el programa recibís un certificado final, que contempla tu participación y la aplicación práctica del Método BASE.</p>
-            </div>
-          </details>
-          <details>
-            <summary>¿Qué diferencia hay entre el programa y el 1 a 1?</summary>
-            <div class="faq-body">
-              <p>En el Programa RUMBO trabajás el método en grupo. En el 1 a 1 todo el proceso gira alrededor de tu situación. [COMPLETAR: otras diferencias concretas]</p>
-            </div>
-          </details>
-          <details>
-            <summary>¿Cómo se empieza?</summary>
-            <div class="faq-body">
-              <p>Me escribís por WhatsApp, me contás en qué estás y vemos qué formato te conviene. [COMPLETAR: si hay una primera charla sin cargo u otro paso previo]</p>
-            </div>
-          </details>
+        <div class="rama-grid">
+          <div class="rama-photo-wrap">
+            <img class="rama-photo" src="rama.png" alt="Ramiro Caffarena - Con Rumbo" />
+          </div>
+          <div>
+            <div class="eyebrow">QUIÉN ESTÁ DETRÁS</div>
+            <h2>Soy Rama.</h2>
+            <p class="text-light"><strong>Ramiro Caffarena.</strong> Soy asesor y coach en Mar del Plata.</p>
+            <p>Acompaño a personas y negocios a cumplir metas y objetivos. No con frases motivacionales: con herramientas, plan de acción, gestión, medibles y datos.</p>
+            <p class="no-margin">Con Rumbo nació para eso: trabajar con tu realidad y construir una trayectoria con dirección clara. El crecimiento profesional no se improvisa, se diseña con intención.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 10. Cierre -->
-    <section id="contacto" class="section light closing">
-      <div class="container narrow center">
-        <h2 class="reveal">Ya sabés lo que tenés que hacer.<br><span class="mark">Empecemos</span>.</h2>
-        <p class="lead reveal">Escribime y vemos juntos por dónde arrancar.</p>
-        <a class="btn btn-lg reveal" data-wa href="#">
-          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-          Escribime por WhatsApp
-        </a>
+    <section class="section" id="preguntas">
+      <div class="container">
+        <div class="eyebrow">PREGUNTAS FRECUENTES</div>
+        <h2>Lo que siempre me preguntan.</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Para quién es el Método BASE?</div>
+          <p class="no-margin">Para personas que trabajan en relación de dependencia, lideran equipos o emprenden, y quieren más orden y dirección. Si sentís desorden o agotamiento, querés mejorar tu relación con la plata, sostener hábitos o crecer profesionalmente, es para vos. No hace falta experiencia previa.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Cuánto dura?</div>
+          <p class="no-margin">El Programa RUMBO dura 10 semanas. [COMPLETAR: frecuencia de encuentros y duración del 1 a 1]</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Es presencial u online?</div>
+          <p class="no-margin">Es híbrido: combina encuentros presenciales con encuentros online en vivo. [COMPLETAR: lugar de los presenciales y si se puede cursar 100% online]</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Entregan certificado?</div>
+          <p class="no-margin">Sí. Al terminar el programa recibís un certificado final, que contempla tu participación y la aplicación práctica del Método BASE.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Qué diferencia hay entre el programa y el 1 a 1?</div>
+          <p class="no-margin">En el Programa RUMBO trabajás el método en grupo. En el 1 a 1 todo el proceso gira alrededor de tu situación. [COMPLETAR: otras diferencias concretas]</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Cómo se empieza?</div>
+          <p class="no-margin">Me escribís por WhatsApp, me contás en qué estás y vemos qué formato te conviene. [COMPLETAR: si hay una primera charla sin cargo u otro paso previo]</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container">
+        <h2>Ya sabés lo que tenés que hacer. Empecemos.</h2>
+        <p class="note-italic"><em>Escribime y vemos juntos por dónde arrancar.</em></p>
+        <a class="btn btn-primary" id="btn-whatsapp" href="#contacto" rel="noopener">Escribime por WhatsApp</a>
       </div>
     </section>
   </main>
 
-  <!-- 11. Pie -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">Con Rumbo <span aria-hidden="true">·</span> Método BASE</p>
-      <ul class="footer-links">
-        <li><a href="https://www.instagram.com/conrumbo.mdp/" target="_blank" rel="noopener">@conrumbo.mdp</a></li>
-        <li><a href="https://www.instagram.com/ramirocaffarena_consultor/" target="_blank" rel="noopener">@ramirocaffarena_consultor</a></li>
-      </ul>
-      <p class="footer-place">Mar del Plata, Argentina</p>
+    <div class="container">
+      <p class="footer-brand">Con Rumbo · Método BASE</p>
+      <p>
+        <a href="https://instagram.com/conrumbo.mdp" target="_blank" rel="noopener">@conrumbo.mdp</a> ·
+        <a href="https://instagram.com/ramirocaffarena_consultor" target="_blank" rel="noopener">@ramirocaffarena_consultor</a>
+      </p>
+      <p class="no-margin">Mar del Plata, Argentina</p>
     </div>
   </footer>
 
-  <!-- Botón flotante de WhatsApp (mobile y escritorio) -->
-  <a class="wa-float" data-wa href="#" aria-label="Escribime por WhatsApp">
-    <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-  </a>
-
-  <!-- Ícono WhatsApp -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-wa" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/>
-    </symbol>
-  </svg>
+  <script src="main.js"></script>
 </body>
 </html>
